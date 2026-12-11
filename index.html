@@ -1,1140 +1,459 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-AR" class="no-js">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pristine S.R.L. | Servicios de Higiene Técnica y Limpieza Corporativa</title>
-    <meta name="description" content="Servicios profesionales de limpieza y desinfección para plantas industriales, centros de salud, logística y oficinas en CABA y GBA. Sistema de Gestión de Calidad.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --navy-dark: #071D3A;
-            --blue-corp: #00469B;
-            --blue-hover: #003577;
-            --cyan-accent: #0096C7;
-            --bg-white: #FFFFFF;
-            --bg-gray: #F4F6F9;
-            --border-light: #E2E8F0;
-            --text-main: #1E293B;
-            --text-muted: #475569;
-            --shadow-sm: 0 2px 8px rgba(7, 29, 58, 0.06);
-            --shadow-md: 0 10px 30px rgba(7, 29, 58, 0.14);
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pristine S.R.L. | Servicios de Higiene Técnica y Limpieza Corporativa</title>
+<meta name="description" content="Servicios profesionales de limpieza y desinfección para plantas industriales, centros de salud, logística y oficinas en CABA y GBA. Sistema de Gestión de Calidad propio.">
+<meta name="theme-color" content="#071D3A">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:title" content="Pristine S.R.L. | Higiene técnica y limpieza corporativa">
+<meta property="og:description" content="Limpieza y desinfección con protocolos auditables y supervisión permanente en CABA y GBA.">
+<!-- COMPLETAR con tu dominio real (URL absoluta): <link rel="canonical" href="https://TU-DOMINIO/"> · <meta property="og:url" content="https://TU-DOMINIO/"> · <meta property="og:image" content="https://TU-DOMINIO/img/og-image.jpg"> -->
+<link rel="icon" href="img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://leads.godixital.com">
+<script>document.documentElement.className='js'</script>
+<link rel="preload" href="fonts/ibm-plex-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" imagesrcset="img/hero-1000.webp 1000w, img/hero-1600.webp 1600w, img/hero-2400.webp 2400w" imagesizes="100vw" fetchpriority="high">
+<style>
+@font-face{font-family:"IBM Plex Sans";src:url("fonts/ibm-plex-sans-latin-wght-normal.woff2") format("woff2");font-weight:100 700;font-style:normal;font-display:swap}
+:root{--navy:#071D3A;--blue:#00469B;--blue-h:#003577;--cyan:#0096C7;--gray:#F4F6F9;--line:#E2E8F0;--line2:#CBD5E1;--text:#1E293B;--muted:#475569;--field:#7B8AA0;--nav-h:92px;--r:6px;--font:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 16px);-webkit-text-size-adjust:100%}
+body,h1,h2,h3,p,ul,address{margin:0}
+ul{padding:0;list-style:none}
+body{font-family:var(--font);font-size:16px;line-height:1.6;color:var(--text);background:#fff;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+input,select,textarea,button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+.container{max-width:1200px;margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:16px;top:-60px;z-index:1000;background:var(--navy);color:#fff;padding:10px 16px;border-radius:var(--r);font-weight:600;text-decoration:none}
+.skip:focus{top:12px}
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-            scroll-behavior: smooth;
-        }
+/* Barra superior y header */
+.top-bar{background:var(--navy);color:#CBD5E1;font-size:13px}
+.top-bar .container{display:flex;justify-content:space-between;gap:24px;min-height:36px;align-items:center}
+.top-bar-items{display:flex;gap:24px}
+.top-bar a{color:inherit;text-decoration:none}
+.top-bar a:hover{text-decoration:underline}
+header{position:sticky;top:0;z-index:999;background:#fff;border-bottom:1px solid var(--line);transition:box-shadow .25s}
+header.scrolled{box-shadow:0 6px 20px rgba(7,29,58,.1)}
+.navbar{display:flex;justify-content:space-between;align-items:center;height:var(--nav-h)}
+.brand img{height:84px;width:auto;transform-origin:left center;transition:transform .25s}
+header.scrolled .brand img{transform:scale(.86)}
+.nav-links{display:flex;align-items:center;gap:28px}
+.nav-links a{color:var(--text);font-size:15px;font-weight:500;text-decoration:none}
+.nav-links a:hover{color:var(--blue)}
+.nav-links .btn-nav{background:var(--blue);color:#fff;font-weight:600;padding:12px 20px;border-radius:var(--r)}
+.nav-links .btn-nav:hover{background:var(--blue-h);color:#fff}
 
-        body {
-            background-color: var(--bg-white);
-            color: var(--text-main);
-            line-height: 1.6;
-            -webkit-font-smoothing: antialiased;
-        }
+/* Hero */
+.hero{position:relative;isolation:isolate;overflow:hidden;background:#0a3a78;color:#fff;padding:clamp(48px,7vw,96px) 0 clamp(56px,8vw,104px)}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% center;z-index:-2}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(7,29,58,.6) 0%,rgba(7,29,58,.3) 42%,rgba(7,29,58,0) 66%)}
+.hero-copy{max-width:580px;text-shadow:0 1px 14px rgba(7,29,58,.35)}
+.kicker{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:600;color:#BAE6FD;margin-bottom:18px}
+.kicker::before{content:"";width:28px;height:3px;background:var(--cyan)}
+.hero h1{font-size:clamp(2rem,1.2rem + 2.6vw,2.75rem);line-height:1.12;font-weight:700;letter-spacing:-.015em;margin-bottom:20px}
+.lead{font-size:1.125rem;color:#F1F5F9;max-width:50ch;margin-bottom:28px}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:12px 24px}
+.checks li{display:flex;gap:10px;font-size:15px;font-weight:500}
+.checks svg{width:20px;height:20px;flex:none;color:#7DD3FC;margin-top:2px}
+.hero .btn-white{display:inline-block;margin-top:32px;text-shadow:none}
 
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 24px;
-        }
+/* Presupuesto */
+.quote-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,88px);align-items:start}
+.quote-pitch{position:sticky;top:calc(var(--nav-h) + 32px)}
+.kpis{margin-top:32px;border-top:1px solid var(--line2)}
+.kpis div{display:flex;align-items:baseline;gap:16px;padding:16px 0;border-bottom:1px solid var(--line2)}
+.kpis strong{flex:none;min-width:112px;font-size:2rem;line-height:1;font-weight:700;color:var(--blue)}
+.kpis span{color:var(--muted)}
 
-        /* ================= TOP BAR & HEADER ESTABLE (SIN TEMBLOR) ================= */
-        .top-bar {
-            background-color: var(--navy-dark);
-            color: #CBD5E1;
-            font-size: 12.5px;
-            padding: 6px 0;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-        }
-        .top-bar-inner {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-        .top-bar-items {
-            display: flex;
-            gap: 24px;
-        }
-        .top-bar-item {
-            display: flex;
-            align-items: center;
-            gap: 6px;
-        }
-        .top-bar-item svg {
-            width: 14px;
-            height: 14px;
-            color: var(--cyan-accent);
-        }
+/* Formulario */
+.quote{background:#fff;border-radius:var(--r);border-top:4px solid var(--cyan);padding:clamp(22px,3vw,32px);box-shadow:0 12px 40px rgba(7,29,58,.12)}
+.row{margin-bottom:14px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:14px}
+label{display:block;font-size:14px;font-weight:600;color:var(--navy);margin-bottom:5px}
+.form-input{width:100%;min-height:46px;padding:11px 14px;font-size:16px;background:#fff;border:1px solid var(--field);border-radius:var(--r)}
+.form-input::placeholder{color:#64748B}
+.form-input:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(0,70,155,.25)}
+select.form-input{appearance:none;padding-right:42px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23475569' stroke-width='2.5'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 12px center/18px}
+textarea.form-input{resize:vertical;min-height:84px}
+.btn-submit{width:100%;min-height:52px;margin-top:8px;background:var(--blue);color:#fff;border:0;border-radius:var(--r);font-size:1.0625rem;font-weight:600;cursor:pointer;transition:background .2s}
+.btn-submit:hover{background:var(--blue-h)}
+.legal{font-size:13px;color:var(--muted);text-align:center;margin-top:12px}
 
-        header {
-            background-color: var(--bg-white);
-            border-bottom: 1px solid var(--border-light);
-            position: sticky;
-            top: 0;
-            z-index: 999;
-            box-shadow: var(--shadow-sm);
-            transition: box-shadow 0.25s ease;
-        }
-        header.scrolled {
-            box-shadow: 0 6px 20px rgba(7, 29, 58, 0.10);
-        }
-        .navbar {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            height: 104px;
-        }
-        .brand-logo {
-            display: flex;
-            align-items: center;
-            flex-shrink: 0;
-            text-decoration: none;
-        }
-        .brand-logo img {
-            height: 82px;
-            width: auto;
-            display: block;
-            object-fit: contain;
-            transform-origin: left center;
-            transform: scale(1.16);
-            transition: transform 0.25s cubic-bezier(0.25, 0.8, 0.25, 1);
-            will-change: transform;
-        }
-        header.scrolled .brand-logo img {
-            transform: scale(0.84);
-        }
-        .nav-links {
-            display: flex;
-            align-items: center;
-            gap: 32px;
-        }
-        .nav-links a:not(.btn-cta-nav) {
-            text-decoration: none;
-            color: var(--text-main);
-            font-size: 14px;
-            font-weight: 600;
-            transition: color 0.2s;
-        }
-        .nav-links a:not(.btn-cta-nav):hover {
-            color: var(--blue-corp);
-        }
-        .btn-cta-nav {
-            background-color: var(--blue-corp);
-            color: #FFFFFF;
-            text-decoration: none;
-            font-size: 14px;
-            font-weight: 600;
-            padding: 11px 22px;
-            border-radius: 6px;
-            transition: background-color 0.2s;
-        }
-        .btn-cta-nav:hover {
-            background-color: var(--blue-hover);
-        }
+/* Clientes */
+.clients{padding:40px 0;border-bottom:1px solid var(--line)}
+.clients p{text-align:center;font-size:15px;font-weight:500;color:var(--muted);margin-bottom:24px}
+.carousel{position:relative;overflow:hidden}
+.carousel::before,.carousel::after{content:"";position:absolute;top:0;bottom:0;width:80px;z-index:2;pointer-events:none}
+.carousel::before{left:0;background:linear-gradient(to right,#fff,transparent)}
+.carousel::after{right:0;background:linear-gradient(to left,#fff,transparent)}
+.track{display:flex;align-items:center;width:max-content;animation:marquee var(--dur,40s) linear infinite}
+.track:hover,.track:focus-within{animation-play-state:paused}
+.logo{flex:none;width:180px;height:64px;margin-right:48px;display:flex;align-items:center;justify-content:center}
+.logo img{max-height:44px;max-width:150px;width:auto;height:auto;object-fit:contain;opacity:.85;transition:opacity .25s}
+.logo:hover img{opacity:1}
+@keyframes marquee{to{transform:translateX(-50%)}}
+.no-js .track{animation:none;width:auto;flex-wrap:wrap;justify-content:center;row-gap:16px}
+.no-js .carousel::before,.no-js .carousel::after{display:none}
 
-        /* ================= HERO + FORMULARIO B2B ================= */
-        .hero {
-            position: relative;
-            background-color: var(--navy-dark);
-            background-image: linear-gradient(95deg, rgba(7, 29, 58, 0.91) 0%, rgba(7, 29, 58, 0.80) 55%, rgba(0, 70, 155, 0.72) 100%), url('img/hero-industrial.jpg');
-            background-size: cover;
-            background-position: center;
-            padding: 72px 0 84px;
-            color: #FFFFFF;
-        }
-        .hero-grid {
-            display: grid;
-            grid-template-columns: 1.15fr 0.85fr;
-            gap: 48px;
-            align-items: center;
-        }
-        .hero-kicker {
-            display: inline-block;
-            background-color: rgba(0, 150, 199, 0.22);
-            border-left: 3px solid var(--cyan-accent);
-            color: #E0F2FE;
-            font-size: 13px;
-            font-weight: 700;
-            letter-spacing: 0.8px;
-            text-transform: uppercase;
-            padding: 6px 14px;
-            margin-bottom: 20px;
-        }
-        .hero-title {
-            font-size: 42px;
-            font-weight: 800;
-            line-height: 1.18;
-            letter-spacing: -0.5px;
-            margin-bottom: 20px;
-            color: #FFFFFF;
-        }
-        .hero-lead {
-            font-size: 17px;
-            color: #E2E8F0;
-            margin-bottom: 32px;
-            max-width: 560px;
-            font-weight: 400;
-        }
-        .hero-checklist {
-            list-style: none;
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 14px 20px;
-            margin-bottom: 36px;
-        }
-        .hero-checklist li {
-            display: flex;
-            align-items: flex-start;
-            gap: 10px;
-            font-size: 14px;
-            font-weight: 500;
-            color: #F1F5F9;
-        }
-        .hero-checklist svg {
-            width: 18px;
-            height: 18px;
-            color: var(--cyan-accent);
-            flex-shrink: 0;
-            margin-top: 2px;
-        }
-        .hero-kpis {
-            display: flex;
-            gap: 36px;
-            padding-top: 24px;
-            border-top: 1px solid rgba(255, 255, 255, 0.16);
-        }
-        .kpi-box strong {
-            display: block;
-            font-size: 26px;
-            font-weight: 800;
-            color: #FFFFFF;
-            line-height: 1.1;
-        }
-        .kpi-box span {
-            font-size: 12px;
-            color: #CBD5E1;
-            display: block;
-            margin-top: 4px;
-        }
+/* Secciones */
+.section{padding:clamp(56px,8vw,96px) 0}
+.section--gray{background:var(--gray)}
+.head{max-width:64ch;margin-bottom:clamp(32px,4vw,48px)}
+.head h2,.pillars-intro h2,.quote-pitch h2{font-size:clamp(1.75rem,1.2rem + 1.8vw,2.5rem);line-height:1.2;font-weight:700;letter-spacing:-.01em;color:var(--navy);margin-bottom:14px}
+.head p,.pillars-intro p,.quote-pitch>p{font-size:1.125rem;color:var(--muted)}
+.services{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.service{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.photo{position:relative;aspect-ratio:16/10;background:var(--line)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.tag{position:absolute;left:12px;bottom:12px;background:var(--navy);color:#fff;font-size:13px;font-weight:600;padding:4px 12px;border-radius:4px}
+.service-body{flex:1;display:flex;flex-direction:column;padding:24px}
+.service h3{font-size:1.25rem;line-height:1.3;font-weight:700;color:var(--navy);margin-bottom:10px}
+.service-body p{color:var(--muted);margin-bottom:18px}
+.bullets{margin-top:auto;padding-top:16px;border-top:1px solid var(--line);display:grid;gap:8px}
+.bullets li{display:flex;gap:10px;font-size:15px;font-weight:500}
+.bullets li::before{content:"";flex:none;width:18px;height:18px;margin-top:3px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2300469B' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E") center/contain no-repeat}
 
-        /* Formulario Sólido Corporativo */
-        .quote-box {
-            background-color: #FFFFFF;
-            color: var(--text-main);
-            border-radius: 8px;
-            padding: 32px;
-            box-shadow: var(--shadow-md);
-            border-top: 4px solid var(--cyan-accent);
-        }
-        .quote-box-header {
-            margin-bottom: 22px;
-        }
-        .quote-box-header h2 {
-            font-size: 22px;
-            font-weight: 700;
-            color: var(--navy-dark);
-            margin-bottom: 6px;
-        }
-        .quote-box-header p {
-            font-size: 13.5px;
-            color: var(--text-muted);
-        }
-        .form-row {
-            margin-bottom: 14px;
-        }
-        .form-row-2col {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 12px;
-            margin-bottom: 14px;
-        }
-        .form-row label, .form-row-2col label {
-            display: block;
-            font-size: 12.5px;
-            font-weight: 600;
-            color: var(--navy-dark);
-            margin-bottom: 5px;
-        }
-        .form-input {
-            width: 100%;
-            padding: 10px 12px;
-            border: 1px solid #CBD5E1;
-            border-radius: 5px;
-            font-size: 14px;
-            color: var(--text-main);
-            background-color: #F8FAFC;
-            transition: border-color 0.2s, background-color 0.2s;
-        }
-        .form-input:focus {
-            outline: none;
-            border-color: var(--blue-corp);
-            background-color: #FFFFFF;
-        }
-        textarea.form-input {
-            resize: vertical;
-            min-height: 76px;
-        }
-        .btn-submit {
-            width: 100%;
-            background-color: var(--blue-corp);
-            color: #FFFFFF;
-            border: none;
-            border-radius: 5px;
-            padding: 14px 20px;
-            font-size: 15px;
-            font-weight: 700;
-            cursor: pointer;
-            margin-top: 8px;
-            transition: background-color 0.2s;
-        }
-        .btn-submit:hover {
-            background-color: var(--blue-hover);
-        }
-        .form-legal {
-            font-size: 11.5px;
-            color: var(--text-muted);
-            text-align: center;
-            margin-top: 12px;
-        }
+.pillars{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,88px);align-items:start}
+.pillars-intro{position:sticky;top:calc(var(--nav-h) + 32px)}
+.pillars-list li{padding:26px 0;border-top:1px solid var(--line2)}
+.pillars-list li:first-child{padding-top:0;border-top:0}
+.pillars-list h3{font-size:1.25rem;line-height:1.3;font-weight:700;color:var(--navy);margin-bottom:8px}
+.pillars-list p{color:var(--muted);max-width:60ch}
 
-        /* ================= CARRUSEL DE CLIENTES ================= */
-        .clients-strip {
-            background-color: var(--bg-white);
-            padding: 44px 0;
-            border-bottom: 1px solid var(--border-light);
-        }
-        .clients-label {
-            text-align: center;
-            font-size: 12px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 1.4px;
-            color: var(--text-muted);
-            margin-bottom: 26px;
-        }
-        .carousel-viewport {
-            overflow: hidden;
-            position: relative;
-            width: 100%;
-        }
-        .carousel-viewport::before,
-        .carousel-viewport::after {
-            content: "";
-            position: absolute;
-            top: 0;
-            width: 90px;
-            height: 100%;
-            z-index: 2;
-            pointer-events: none;
-        }
-        .carousel-viewport::before {
-            left: 0;
-            background: linear-gradient(to right, #FFFFFF, transparent);
-        }
-        .carousel-viewport::after {
-            right: 0;
-            background: linear-gradient(to left, #FFFFFF, transparent);
-        }
-        .carousel-track {
-            display: flex;
-            align-items: center;
-            gap: 32px;
-            width: max-content;
-            animation: scrollLogos 30s linear infinite;
-        }
-        .carousel-track:hover {
-            animation-play-state: paused;
-        }
-        .client-logo-card {
-            background-color: #F8FAFC;
-            border: 1px solid #E2E8F0;
-            border-radius: 6px;
-            padding: 14px 24px;
-            height: 82px;
-            width: 210px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            transition: background-color 0.25s, border-color 0.25s;
-        }
-        .client-logo-card:hover {
-            background-color: #F1F5F9;
-            border-color: #CBD5E1;
-        }
-        .client-logo-card img {
-            max-height: 46px;
-            max-width: 155px;
-            width: auto;
-            height: auto;
-            object-fit: contain;
-            opacity: 0.85;
-            transition: opacity 0.25s ease, transform 0.25s ease;
-        }
-        .client-logo-card:hover img {
-            opacity: 1;
-            transform: scale(1.03);
-        }
+.mv{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,64px);margin-bottom:56px}
+.mv article{border-top:3px solid var(--blue);padding-top:20px}
+.mv h3{font-size:1.25rem;font-weight:700;color:var(--blue);margin-bottom:10px}
+.mv p{font-size:1.125rem;line-height:1.65;max-width:60ch}
+.values-title{font-size:1.25rem;font-weight:700;color:var(--navy);margin-bottom:20px}
+.values{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px}
+.values li{border-top:1px solid var(--line2);padding-top:14px}
+.values strong{display:block;color:var(--navy);margin-bottom:4px}
+.values span{display:block;font-size:15px;color:var(--muted)}
 
-        @keyframes scrollLogos {
-            0% { transform: translateX(0); }
-            100% { transform: translateX(-50%); }
-        }
+/* CTA y footer */
+.cta{background:var(--blue);color:#fff;padding:56px 0}
+.cta .container{display:flex;justify-content:space-between;align-items:center;gap:32px}
+.cta h2{font-size:clamp(1.5rem,1.1rem + 1.4vw,2rem);line-height:1.25;font-weight:700;margin-bottom:8px}
+.cta p{font-size:1.0625rem;color:#DBEAFE}
+.btn-white{flex:none;background:#fff;color:var(--navy);font-weight:600;text-decoration:none;padding:15px 28px;border-radius:var(--r);transition:background .2s}
+.btn-white:hover{background:#F1F5F9}
+.cta :focus-visible{outline-color:#fff}
+footer{background:var(--navy);color:#94A3B8;font-size:15px;padding:56px 0 28px}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:40px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.12)}
+.footer-logo{display:inline-block;background:#fff;padding:12px 20px;border-radius:var(--r);margin-bottom:16px}
+.footer-logo img{height:76px;width:auto}
+footer h2{font-size:15px;font-weight:700;color:#fff;margin-bottom:14px}
+footer ul{display:grid;gap:10px}
+footer address{font-style:normal}
+footer a{color:#CBD5E1}
+footer a:hover{color:#fff}
+.footer-copy{display:flex;justify-content:space-between;gap:12px;padding-top:24px;font-size:14px}
 
-        /* ================= SECCIONES GENERALES ================= */
-        .section-padding {
-            padding: 80px 0;
-        }
-        .bg-gray {
-            background-color: var(--bg-gray);
-        }
-        .section-head {
-            max-width: 720px;
-            margin: 0 auto 52px;
-            text-align: center;
-        }
-        .section-eyebrow {
-            display: inline-block;
-            font-size: 12.5px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 1.2px;
-            color: var(--blue-corp);
-            margin-bottom: 10px;
-        }
-        .section-head h2 {
-            font-size: 32px;
-            font-weight: 800;
-            color: var(--navy-dark);
-            line-height: 1.25;
-            margin-bottom: 14px;
-        }
-        .section-head p {
-            font-size: 16px;
-            color: var(--text-muted);
-        }
-
-        /* ================= SERVICIOS / SECTORES ================= */
-        .services-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 28px;
-        }
-        .service-box {
-            background-color: #FFFFFF;
-            border: 1px solid var(--border-light);
-            border-radius: 8px;
-            overflow: hidden;
-            box-shadow: var(--shadow-sm);
-            display: flex;
-            flex-direction: column;
-        }
-        .service-photo {
-            height: 230px;
-            width: 100%;
-            overflow: hidden;
-            position: relative;
-            background-color: #E2E8F0;
-        }
-        .service-photo img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            display: block;
-        }
-        .service-tag {
-            position: absolute;
-            bottom: 12px;
-            left: 12px;
-            background-color: var(--navy-dark);
-            color: #FFFFFF;
-            font-size: 11.5px;
-            font-weight: 700;
-            padding: 5px 12px;
-            border-radius: 4px;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-        }
-        .service-content {
-            padding: 26px;
-            flex-grow: 1;
-            display: flex;
-            flex-direction: column;
-        }
-        .service-content h3 {
-            font-size: 20px;
-            font-weight: 700;
-            color: var(--navy-dark);
-            margin-bottom: 10px;
-        }
-        .service-content p {
-            font-size: 14.5px;
-            color: var(--text-muted);
-            margin-bottom: 18px;
-        }
-        .service-bullets {
-            list-style: none;
-            margin-top: auto;
-            padding-top: 16px;
-            border-top: 1px solid var(--border-light);
-            display: flex;
-            flex-direction: column;
-            gap: 8px;
-        }
-        .service-bullets li {
-            font-size: 13.5px;
-            font-weight: 500;
-            color: var(--text-main);
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-        .service-bullets li::before {
-            content: "▪";
-            color: var(--blue-corp);
-            font-size: 16px;
-        }
-
-        /* ================= POR QUÉ ELEGIRNOS (SGC) ================= */
-        .pillars-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 24px;
-        }
-        .pillar-item {
-            background-color: #FFFFFF;
-            border: 1px solid var(--border-light);
-            border-left: 4px solid var(--blue-corp);
-            border-radius: 6px;
-            padding: 28px;
-            box-shadow: var(--shadow-sm);
-        }
-        .pillar-header {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            margin-bottom: 12px;
-        }
-        .pillar-num {
-            background-color: #EFF6FF;
-            color: var(--blue-corp);
-            font-weight: 800;
-            font-size: 14px;
-            width: 34px;
-            height: 34px;
-            border-radius: 6px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            flex-shrink: 0;
-        }
-        .pillar-item h3 {
-            font-size: 18px;
-            font-weight: 700;
-            color: var(--navy-dark);
-        }
-        .pillar-item p {
-            font-size: 14.5px;
-            color: var(--text-muted);
-        }
-
-        /* ================= IDENTIDAD: MISIÓN, VISIÓN Y VALORES ================= */
-        .identity-layout {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 32px;
-            margin-bottom: 36px;
-        }
-        .mv-panel {
-            background-color: var(--bg-gray);
-            border: 1px solid var(--border-light);
-            border-radius: 8px;
-            padding: 32px;
-        }
-        .mv-panel h3 {
-            font-size: 19px;
-            font-weight: 800;
-            color: var(--blue-corp);
-            margin-bottom: 12px;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-        }
-        .mv-panel p {
-            font-size: 15px;
-            color: var(--text-main);
-            line-height: 1.65;
-        }
-        .values-strip {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 20px;
-        }
-        .val-card {
-            border: 1px solid var(--border-light);
-            border-radius: 6px;
-            padding: 20px;
-            background-color: #FFFFFF;
-        }
-        .val-card strong {
-            display: block;
-            font-size: 15px;
-            font-weight: 700;
-            color: var(--navy-dark);
-            margin-bottom: 6px;
-        }
-        .val-card span {
-            font-size: 13.5px;
-            color: var(--text-muted);
-            display: block;
-        }
-
-        /* ================= BANNER CIERRE ================= */
-        .cta-band {
-            background-color: var(--blue-corp);
-            color: #FFFFFF;
-            padding: 56px 0;
-        }
-        .cta-band-inner {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 32px;
-        }
-        .cta-band h2 {
-            font-size: 28px;
-            font-weight: 800;
-            margin-bottom: 8px;
-        }
-        .cta-band p {
-            font-size: 16px;
-            color: #DBEAFE;
-        }
-        .btn-white {
-            background-color: #FFFFFF;
-            color: var(--navy-dark);
-            text-decoration: none;
-            font-weight: 700;
-            font-size: 15px;
-            padding: 15px 28px;
-            border-radius: 6px;
-            white-space: nowrap;
-            transition: background-color 0.2s;
-        }
-        .btn-white:hover {
-            background-color: #F1F5F9;
-        }
-
-        /* ================= FOOTER ================= */
-        footer {
-            background-color: var(--navy-dark);
-            color: #94A3B8;
-            padding: 56px 0 28px;
-            font-size: 14px;
-        }
-        .footer-grid {
-            display: grid;
-            grid-template-columns: 1.3fr 1fr 1fr;
-            gap: 40px;
-            padding-bottom: 40px;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-        }
-        .footer-logo-wrap {
-            background-color: #FFFFFF;
-            display: inline-block;
-            padding: 14px 24px;
-            border-radius: 6px;
-            margin-bottom: 16px;
-        }
-        .footer-logo-wrap img {
-            height: 112px;
-            width: auto;
-            display: block;
-            object-fit: contain;
-        }
-        .footer-col h4 {
-            color: #FFFFFF;
-            font-size: 14px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.8px;
-            margin-bottom: 16px;
-        }
-        .footer-col ul {
-            list-style: none;
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-        }
-        .footer-col a {
-            color: #CBD5E1;
-            text-decoration: none;
-        }
-        .footer-col a:hover {
-            color: #FFFFFF;
-            text-decoration: underline;
-        }
-        .footer-copy {
-            padding-top: 24px;
-            display: flex;
-            justify-content: space-between;
-            font-size: 12.5px;
-            color: #64748B;
-        }
-
-        /* ================= RESPONSIVE ================= */
-        @media (max-width: 992px) {
-            .hero-grid { grid-template-columns: 1fr; }
-            .services-grid { grid-template-columns: 1fr; }
-            .pillars-grid { grid-template-columns: 1fr; }
-            .identity-layout { grid-template-columns: 1fr; }
-            .values-strip { grid-template-columns: 1fr 1fr; }
-            .cta-band-inner { flex-direction: column; text-align: center; }
-            .footer-grid { grid-template-columns: 1fr; gap: 28px; }
-        }
-        @media (max-width: 640px) {
-            .top-bar { display: none; }
-            .navbar { height: 86px; }
-            .brand-logo img { height: 68px; transform: scale(1.06); }
-            header.scrolled .brand-logo img { transform: scale(0.84); }
-            .nav-links a:not(.btn-cta-nav) { display: none; }
-            .hero-title { font-size: 30px; }
-            .hero-checklist { grid-template-columns: 1fr; }
-            .hero-kpis { flex-wrap: wrap; gap: 20px; }
-            .form-row-2col { grid-template-columns: 1fr; }
-            .values-strip { grid-template-columns: 1fr; }
-            .footer-copy { flex-direction: column; gap: 8px; text-align: center; }
-        }
-    </style>
+@media (prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+*,*::before,*::after{transition-duration:.01ms!important}
+.track{animation:none;width:auto;flex-wrap:wrap;justify-content:center;row-gap:16px}
+.track [aria-hidden="true"]{display:none}
+.carousel::before,.carousel::after{display:none}
+}
+@media (max-width:992px){
+.quote-grid,.pillars,.mv,.footer-grid,.services{grid-template-columns:1fr}
+.hero::before{background:rgba(7,29,58,.74)}
+.values{grid-template-columns:1fr 1fr}
+.pillars-intro,.quote-pitch{position:static}
+.cta .container{flex-direction:column;text-align:center}
+.footer-grid{gap:28px}
+}
+@media (max-width:860px){
+:root{--nav-h:72px}
+.top-bar,.nav-links a:not(.btn-nav){display:none}
+.brand img{height:60px}
+}
+@media (max-width:640px){
+.checks,.values,.row2{grid-template-columns:1fr}
+.footer-copy{flex-direction:column;text-align:center}
+}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Pristine S.R.L.","description":"Servicios de higiene técnica, limpieza y desinfección para plantas industriales, centros de salud, logística y oficinas.","email":"comercial@pristinesrl.com.ar","address":{"@type":"PostalAddress","streetAddress":"Concejal Tribulato 548","addressLocality":"San Miguel","addressRegion":"Buenos Aires","addressCountry":"AR"},"areaServed":["Ciudad Autónoma de Buenos Aires","Gran Buenos Aires"]}</script>
 </head>
 <body>
+<a class="skip" href="#contenido">Ir al contenido</a>
 
-    <!-- Barra Superior de Información -->
-    <div class="top-bar">
-        <div class="container top-bar-inner">
-            <div class="top-bar-items">
-                <div class="top-bar-item">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                    <span>Cobertura Operativa: CABA y Gran Buenos Aires</span>
-                </div>
-                <div class="top-bar-item">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-                    <span>comercial@pristinesrl.com.ar</span>
-                </div>
-            </div>
-            <div>Servicio Corporativo bajo Sistema de Gestión de Calidad (SGC)</div>
-        </div>
+<div class="top-bar">
+  <div class="container">
+    <div class="top-bar-items">
+      <span>Cobertura operativa: CABA y Gran Buenos Aires</span>
+      <a href="mailto:comercial@pristinesrl.com.ar">comercial@pristinesrl.com.ar</a>
     </div>
+    <span>Servicio corporativo bajo Sistema de Gestión de Calidad propio</span>
+  </div>
+</div>
 
-    <!-- Navegación Principal -->
-    <header id="main-header">
-        <div class="container navbar">
-            <a href="#" class="brand-logo">
-                <img src="img/logo-pristine.png" alt="Pristine S.R.L. - Tu bienestar comienza con la limpieza adecuada">
-            </a>
-            <nav class="nav-links">
-                <a href="#servicios">Servicios</a>
-                <a href="#diferenciales">Por qué elegirnos</a>
-                <a href="#nosotros">Nuestra Identidad</a>
-                <a href="#presupuesto" class="btn-cta-nav">Solicitar Presupuesto</a>
-            </nav>
+<header id="main-header">
+  <div class="container navbar">
+    <a href="#" class="brand"><img src="img/logo-pristine.webp" width="297" height="240" alt="Pristine S.R.L. - Tu bienestar comienza con la limpieza adecuada" decoding="async"></a>
+    <nav class="nav-links" aria-label="Principal">
+      <a href="#servicios">Servicios</a>
+      <a href="#diferenciales">Por qué elegirnos</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#presupuesto" class="btn-nav">Solicitar presupuesto</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+<section class="hero">
+  <img class="hero-bg" src="img/hero-1600.webp" srcset="img/hero-1000.webp 1000w, img/hero-1600.webp 1600w, img/hero-2400.webp 2400w" sizes="100vw" width="2400" height="1029" alt="" fetchpriority="high" decoding="async">
+  <div class="container">
+    <div class="hero-copy">
+      <p class="kicker">Higiene técnica y mantenimiento operativo</p>
+      <h1>Liberamos a su empresa de la preocupación por la higiene operativa</h1>
+      <p class="lead">Brindamos servicios integrales de limpieza y desinfección para plantas industriales, centros de salud, logística y edificios corporativos en CABA y GBA, respaldados por protocolos auditables y supervisión permanente.</p>
+      <ul class="checks">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Personal 100% registrado con ART y EPP</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Masters de Servicio y Hojas de Ruta</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Supervisión presencial de proximidad</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Insumos y maquinaria industrial propia</span></li>
+      </ul>
+      <a href="#presupuesto" class="btn-white">Solicitar presupuesto</a>
+    </div>
+  </div>
+</section>
+
+<section class="section section--gray" aria-labelledby="q-title">
+  <div class="container quote-grid">
+    <div class="quote-pitch">
+      <h2 id="q-title">Solicite su presupuesto sin cargo</h2>
+      <p>Complete sus datos y un asesor técnico coordinará un relevamiento en sus instalaciones.</p>
+      <div class="kpis">
+        <div><strong>&gt; 95%</strong><span>Cumplimiento mensual de Master</span></div>
+        <div><strong>&lt; 15%</strong><span>Rotación anual de personal</span></div>
+        <div><strong>100%</strong><span>Capacitación en manejo químico</span></div>
+      </div>
+    </div>
+    <!-- Formulario conectado a Clienty -->
+    <div class="quote" id="presupuesto">
+      <form id="pristine-lead-form" method="POST">
+        <div class="row">
+          <label for="nombre">Nombre y apellido *</label>
+          <input type="text" id="nombre" name="nombre" class="form-input" placeholder="Ej: Martín González" autocomplete="name" required>
         </div>
-    </header>
-
-    <!-- Portada Principal + Formulario Directo -->
-    <section class="hero" id="presupuesto">
-        <div class="container hero-grid">
-            <div>
-                <span class="hero-kicker">Higiene Técnica &amp; Mantenimiento Operativo</span>
-                <h1 class="hero-title">Liberamos a su empresa de la preocupación por la higiene operativa</h1>
-                <p class="hero-lead">
-                    Brindamos servicios integrales de limpieza y desinfección para plantas industriales, centros de salud, logística y edificios corporativos en CABA y GBA, respaldados por protocolos auditables y supervisión permanente.
-                </p>
-
-                <ul class="hero-checklist">
-                    <li>
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                        <span>Personal 100% registrado con ART y EPP</span>
-                    </li>
-                    <li>
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                        <span>Masters de Servicio y Hojas de Ruta</span>
-                    </li>
-                    <li>
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                        <span>Supervisión presencial de proximidad</span>
-                    </li>
-                    <li>
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                        <span>Insumos y maquinaria industrial propia</span>
-                    </li>
-                </ul>
-
-                <div class="hero-kpis">
-                    <div class="kpi-box">
-                        <strong>&gt; 95%</strong>
-                        <span>Cumplimiento mensual de Master</span>
-                    </div>
-                    <div class="kpi-box">
-                        <strong>&lt; 15%</strong>
-                        <span>Rotación anual de personal</span>
-                    </div>
-                    <div class="kpi-box">
-                        <strong>100%</strong>
-                        <span>Capacitación en manejo químico</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Formulario conectado a Clienty -->
-            <div class="quote-box">
-                <div class="quote-box-header">
-                    <h2>Solicite su presupuesto sin cargo</h2>
-                    <p>Complete sus datos y un asesor técnico coordinará un relevamiento en sus instalaciones.</p>
-                </div>
-
-                <form id="pristine-lead-form" method="POST">
-                    <div class="form-row">
-                        <label for="nombre">Nombre y Apellido *</label>
-                        <input type="text" id="nombre" name="nombre" class="form-input" placeholder="Ej: Martín González" required>
-                    </div>
-
-                    <div class="form-row">
-                        <label for="empresa">Empresa / Razón Social *</label>
-                        <input type="text" id="empresa" name="empresa" class="form-input" placeholder="Nombre de la empresa o consorcio" required>
-                    </div>
-
-                    <div class="form-row-2col">
-                        <div>
-                            <label for="telefono">Teléfono / WhatsApp *</label>
-                            <input type="tel" id="telefono" name="telefono" class="form-input" placeholder="Ej: 11 4567 8900" required>
-                        </div>
-                        <div>
-                            <label for="email">Email corporativo *</label>
-                            <input type="email" id="email" name="email" class="form-input" placeholder="nombre@empresa.com" required>
-                        </div>
-                    </div>
-
-                    <div class="form-row">
-                        <label for="rubro">Tipo de establecimiento *</label>
-                        <select id="rubro" name="rubro" class="form-input" required>
-                            <option value="" disabled selected>Seleccione el rubro...</option>
-                            <option value="Planta Industrial">Planta Industrial / Fábrica</option>
-                            <option value="Centro de Salud">Centro de Salud / Diagnóstico / Laboratorio</option>
-                            <option value="Logística y Frío">Centro Logístico / Almacenamiento</option>
-                            <option value="Oficinas Corporativas">Oficinas Corporativas</option>
-                            <option value="Consorcio / Barrio Cerrado">Consorcio / Áreas Comunes</option>
-                        </select>
-                    </div>
-
-                    <div class="form-row">
-                        <label for="mensaje">Localidad / Zona y necesidad estimada</label>
-                        <textarea id="mensaje" name="mensaje" class="form-input" placeholder="Indique localidad (CABA / GBA), superficie aproximada o cantidad de operarios requeridos..."></textarea>
-                    </div>
-
-                    <button type="submit" class="btn-submit">Solicitar Cotización Técnica</button>
-                    <p class="form-legal">Al enviar el formulario será derivado directamente con nuestro equipo comercial.</p>
-                </form>
-            </div>
+        <div class="row">
+          <label for="empresa">Empresa / Razón social *</label>
+          <input type="text" id="empresa" name="empresa" class="form-input" placeholder="Nombre de la empresa o consorcio" autocomplete="organization" required>
         </div>
-    </section>
-
-    <!-- Carrusel Continuo de Clientes -->
-    <section class="clients-strip" aria-label="Empresas que confían en Pristine">
-        <div class="container">
-            <p class="clients-label">Empresas e instituciones que confían en nuestro servicio</p>
+        <div class="row2">
+          <div>
+            <label for="telefono">Teléfono / WhatsApp *</label>
+            <input type="tel" id="telefono" name="telefono" class="form-input" placeholder="Ej: 11 4567 8900" autocomplete="tel" inputmode="tel" required>
+          </div>
+          <div>
+            <label for="email">Email corporativo *</label>
+            <input type="email" id="email" name="email" class="form-input" placeholder="nombre@empresa.com" autocomplete="email" required>
+          </div>
         </div>
-        <div class="carousel-viewport">
-            <div class="carousel-track">
-                <!-- Bloque 1 -->
-                <div class="client-logo-card"><img src="img/logo-grimoldi.png" alt="Grimoldi S.A."></div>
-                <div class="client-logo-card"><img src="img/logo-vetanco.png" alt="Vetanco S.A."></div>
-                <div class="client-logo-card"><img src="img/logo-tesla.png" alt="Centro Médico Tesla Diagnóstico"></div>
-                <div class="client-logo-card"><img src="img/logo-surfrigo.png" alt="Surfrigo S.A."></div>
-                <div class="client-logo-card"><img src="img/logo-tortugas.png" alt="Condominio Tortugas 2"></div>
-                <!-- Bloque 2 (Duplicado exacto para desplazamiento continuo sin cortes) -->
-                <div class="client-logo-card"><img src="img/logo-grimoldi.png" alt="Grimoldi S.A."></div>
-                <div class="client-logo-card"><img src="img/logo-vetanco.png" alt="Vetanco S.A."></div>
-                <div class="client-logo-card"><img src="img/logo-tesla.png" alt="Centro Médico Tesla Diagnóstico"></div>
-                <div class="client-logo-card"><img src="img/logo-surfrigo.png" alt="Surfrigo S.A."></div>
-                <div class="client-logo-card"><img src="img/logo-tortugas.png" alt="Condominio Tortugas 2"></div>
-            </div>
+        <div class="row">
+          <label for="rubro">Tipo de establecimiento *</label>
+          <select id="rubro" name="rubro" class="form-input" required>
+            <option value="" disabled selected>Seleccione el rubro...</option>
+            <option value="Planta Industrial">Planta Industrial / Fábrica</option>
+            <option value="Centro de Salud">Centro de Salud / Diagnóstico / Laboratorio</option>
+            <option value="Logística y Frío">Centro Logístico / Almacenamiento</option>
+            <option value="Oficinas Corporativas">Oficinas Corporativas</option>
+            <option value="Consorcio / Barrio Cerrado">Consorcio / Áreas Comunes</option>
+          </select>
         </div>
-    </section>
-
-    <!-- Servicios Especializados -->
-    <section class="section-padding" id="servicios">
-        <div class="container">
-            <div class="section-head">
-                <span class="section-eyebrow">Alcance Operativo</span>
-                <h2>Soluciones de higiene técnica adaptadas a cada industria</h2>
-                <p>Diseñamos planes de trabajo a medida según las exigencias sanitarias, edilicias y productivas de cada establecimiento.</p>
-            </div>
-
-            <div class="services-grid">
-                <!-- Tarjeta 1 -->
-                <article class="service-box">
-                    <div class="service-photo">
-                        <img data-photo-base="img/hero-industrial" src="img/hero-industrial.jpg" alt="Operario de Pristine con fregadora en planta industrial">
-                        <span class="service-tag">Industria &amp; Logística</span>
-                    </div>
-                    <div class="service-content">
-                        <h3>Plantas Industriales y Logística</h3>
-                        <p>Mantenimiento higiénico continuo en naves industriales, plantas productivas, depósitos y centros de logística refrigerada.</p>
-                        <ul class="service-bullets">
-                            <li>Limpieza mecanizada con fregadoras de pisos</li>
-                            <li>Protocolos de seguridad e higiene en planta</li>
-                            <li>Gestión y clasificación operativa de residuos</li>
-                        </ul>
-                    </div>
-                </article>
-
-                <!-- Tarjeta 2 -->
-                <article class="service-box">
-                    <div class="service-photo">
-                        <img data-photo-base="img/servicio-salud" src="img/servicio-salud.jpg" alt="Especialista de Pristine sanitizando centro de salud">
-                        <span class="service-tag">Salud &amp; Laboratorios</span>
-                    </div>
-                    <div class="service-content">
-                        <h3>Centros de Salud y Diagnóstico</h3>
-                        <p>Desinfección y sanitización controlada para centros médicos, diagnóstico por imágenes y laboratorios veterinarios o clínicos.</p>
-                        <ul class="service-bullets">
-                            <li>Manejo seguro y dosificación exacta de químicos</li>
-                            <li>Procedimientos Operativos Estandarizados (POES)</li>
-                            <li>Personal capacitado en bioseguridad</li>
-                        </ul>
-                    </div>
-                </article>
-
-                <!-- Tarjeta 3 -->
-                <article class="service-box">
-                    <div class="service-photo">
-                        <img data-photo-base="img/servicio-corporativo" src="img/servicio-corporativo.jpg" alt="Supervisor de Pristine auditando oficinas corporativas">
-                        <span class="service-tag">Corporativo &amp; Consorcios</span>
-                    </div>
-                    <div class="service-content">
-                        <h3>Oficinas y Espacios Comunes</h3>
-                        <p>Limpieza integral y mantenimiento preventivo para edificios corporativos, sedes administrativas y conjuntos residenciales.</p>
-                        <ul class="service-bullets">
-                            <li>Auditorías periódicas con Hoja de Ruta digital</li>
-                            <li>Cobertura ágil de ausentismos y reemplazos</li>
-                            <li>Atención a detalles en áreas de alto tránsito</li>
-                        </ul>
-                    </div>
-                </article>
-            </div>
+        <div class="row">
+          <label for="mensaje">Localidad / Zona y necesidad estimada</label>
+          <textarea id="mensaje" name="mensaje" class="form-input" placeholder="Indique localidad (CABA / GBA), superficie aproximada o cantidad de operarios requeridos..."></textarea>
         </div>
-    </section>
+        <button type="submit" class="btn-submit">Solicitar presupuesto</button>
+        <p class="legal">Al enviar el formulario será derivado directamente con nuestro equipo comercial.</p>
+      </form>
+    </div>
+  </div>
+</section>
 
-    <!-- Por qué elegirnos (El Gen Pristine + Calidad) -->
-    <section class="section-padding bg-gray" id="diferenciales">
-        <div class="container">
-            <div class="section-head">
-                <span class="section-eyebrow">Por qué elegir Pristine</span>
-                <h2>Su estándar es nuestro punto de partida</h2>
-                <p>No improvisamos: operamos bajo un Sistema de Gestión de Calidad con indicadores medibles y control real en campo.</p>
-            </div>
+<section class="clients" aria-label="Empresas que confían en Pristine">
+  <div class="container"><p>Empresas e instituciones que confían en nuestro servicio</p></div>
+  <div class="carousel">
+    <div class="track">
+      <div class="logo"><img src="img/logo-grimoldi.webp" width="320" height="69" alt="Grimoldi S.A." loading="lazy" decoding="async"></div>
+      <div class="logo"><img src="img/logo-vetanco.webp" width="101" height="88" alt="Vetanco S.A." loading="lazy" decoding="async"></div>
+      <div class="logo"><img src="img/logo-tesla.webp" width="196" height="88" alt="Centro Médico Tesla Diagnóstico" loading="lazy" decoding="async"></div>
+      <div class="logo"><img src="img/logo-surfrigo.webp" width="246" height="88" alt="Surfrigo S.A." loading="lazy" decoding="async"></div>
+      <div class="logo"><img src="img/logo-tortugas.webp" width="273" height="88" alt="Condominio Tortugas 2" loading="lazy" decoding="async"></div>
+    </div>
+  </div>
+</section>
 
-            <div class="pillars-grid">
-                <div class="pillar-item">
-                    <div class="pillar-header">
-                        <span class="pillar-num">01</span>
-                        <h3>Supervisión de Proximidad</h3>
-                    </div>
-                    <p>Presencia activa en cada cuenta para acompañar al personal operativo y anticipar desvíos antes de que se conviertan en reclamos para su empresa.</p>
-                </div>
-
-                <div class="pillar-item">
-                    <div class="pillar-header">
-                        <span class="pillar-num">02</span>
-                        <h3>Masters de Servicio Auditados</h3>
-                    </div>
-                    <p>Cada establecimiento cuenta con un Master de Servicio detallado por sectores y frecuencias, auditado mensualmente mediante Hojas de Ruta.</p>
-                </div>
-
-                <div class="pillar-item">
-                    <div class="pillar-header">
-                        <span class="pillar-num">03</span>
-                        <h3>Estabilidad y Formación Continua</h3>
-                    </div>
-                    <p>Mantenemos una rotación anual inferior al 15% y capacitamos al 100% de nuestros operarios en uso seguro de productos químicos y elementos de protección.</p>
-                </div>
-
-                <div class="pillar-item">
-                    <div class="pillar-header">
-                        <span class="pillar-num">04</span>
-                        <h3>Rigor Técnico y Respaldo Legal</h3>
-                    </div>
-                    <p>Cumplimiento estricto de normativa laboral, seguros al día, maquinaria adecuada para cada tipo de superficie e insumos profesionales certificados.</p>
-                </div>
-            </div>
+<section class="section" id="servicios">
+  <div class="container">
+    <div class="head">
+      <h2>Soluciones de higiene técnica adaptadas a cada industria</h2>
+      <p>Diseñamos planes de trabajo a medida según las exigencias sanitarias, edilicias y productivas de cada establecimiento.</p>
+    </div>
+    <div class="services">
+      <article class="service">
+        <div class="photo">
+          <img src="img/servicio-industria-640.webp" srcset="img/servicio-industria-640.webp 640w, img/servicio-industria-1000.webp 1000w" sizes="(max-width:992px) 92vw, 380px" width="1000" height="667" alt="Operario de Pristine con fregadora en planta industrial" loading="lazy" decoding="async">
+          <span class="tag">Industria y logística</span>
         </div>
-    </section>
-
-    <!-- Misión, Visión y Valores -->
-    <section class="section-padding" id="nosotros">
-        <div class="container">
-            <div class="section-head">
-                <span class="section-eyebrow">Nuestra Identidad</span>
-                <h2>Misión, Visión y Valores Corporativos</h2>
-                <p>Los principios que guían cada decisión operativa, desde la Dirección hasta cada operario en su puesto de trabajo.</p>
-            </div>
-
-            <div class="identity-layout">
-                <div class="mv-panel">
-                    <h3>Nuestra Misión</h3>
-                    <p>Transformar la higiene operativa en un estándar de excelencia y precisión, garantizando entornos de trabajo seguros y productivos para nuestros clientes. Lideramos con proximidad y rigor técnico, revalorizando el oficio de nuestros colaboradores a través de la formación continua y procesos que aseguran resultados medibles en cada metro cuadrado.</p>
-                </div>
-                <div class="mv-panel">
-                    <h3>Nuestra Visión</h3>
-                    <p>Ser la empresa de servicios de higiene técnica referente en el mercado por su integridad y calidad superior, reconocida por la capacidad de convertir la limpieza en un activo estratégico para las empresas más exigentes, inspirando confianza absoluta en nuestros clientes y orgullo de pertenencia en nuestro equipo.</p>
-                </div>
-            </div>
-
-            <div class="values-strip">
-                <div class="val-card">
-                    <strong>Excelencia como Mínimo</strong>
-                    <span>No aceptamos el "así nomás". Cada tarea se ejecuta con máximo rigor y atención al detalle.</span>
-                </div>
-                <div class="val-card">
-                    <strong>Proximidad y Escucha Activa</strong>
-                    <span>Estamos cerca del operario y del cliente para leer señales y resolver antes del problema.</span>
-                </div>
-                <div class="val-card">
-                    <strong>Rigor Técnico</strong>
-                    <span>Respetamos los procedimientos establecidos sin atajos, con productos y herramientas idóneas.</span>
-                </div>
-                <div class="val-card">
-                    <strong>Transparencia y Confianza</strong>
-                    <span>Actuamos con honestidad, reportando con veracidad y asumiendo responsabilidad.</span>
-                </div>
-                <div class="val-card">
-                    <strong>Empoderamiento</strong>
-                    <span>Cada colaborador es dueño y responsable de la calidad de su propio metro cuadrado.</span>
-                </div>
-                <div class="val-card">
-                    <strong>Compromiso con la Seguridad</strong>
-                    <span>Protegemos la salud de nuestros operarios, clientes y terceros con cultura preventiva.</span>
-                </div>
-            </div>
+        <div class="service-body">
+          <h3>Plantas industriales y logística</h3>
+          <p>Mantenimiento higiénico continuo en naves industriales, plantas productivas, depósitos y centros de logística refrigerada.</p>
+          <ul class="bullets">
+            <li>Limpieza mecanizada con fregadoras de pisos</li>
+            <li>Protocolos de seguridad e higiene en planta</li>
+            <li>Gestión y clasificación operativa de residuos</li>
+          </ul>
         </div>
-    </section>
-
-    <!-- Llamado a la acción final -->
-    <section class="cta-band">
-        <div class="container cta-band-inner">
-            <div>
-                <h2>¿Necesita cotizar o profesionalizar el servicio de limpieza de su empresa?</h2>
-                <p>Coordinamos una visita técnica sin cargo en CABA y Gran Buenos Aires.</p>
-            </div>
-            <a href="#presupuesto" class="btn-white">Solicitar Visita Técnica</a>
+      </article>
+      <article class="service">
+        <div class="photo">
+          <img src="img/servicio-salud-640.webp" srcset="img/servicio-salud-640.webp 640w, img/servicio-salud-1000.webp 1000w" sizes="(max-width:992px) 92vw, 380px" width="1000" height="667" alt="Especialista de Pristine sanitizando centro de salud" loading="lazy" decoding="async">
+          <span class="tag">Salud y laboratorios</span>
         </div>
-    </section>
-
-    <!-- Pie de Página -->
-    <footer>
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-col">
-                    <div class="footer-logo-wrap">
-                        <img src="img/logo-pristine.png" alt="Pristine S.R.L.">
-                    </div>
-                    <p>Tu bienestar comienza con la limpieza adecuada. Servicios profesionales de higiene técnica para industrias, salud y empresas.</p>
-                </div>
-
-                <div class="footer-col">
-                    <h4>Cobertura y Administración</h4>
-                    <ul>
-                        <li>Cobertura operativa: CABA y GBA</li>
-                        <li>Base administrativa: Concejal Tribulato 548, San Miguel, Prov. de Buenos Aires</li>
-                    </ul>
-                </div>
-
-                <div class="footer-col">
-                    <h4>Contacto Comercial</h4>
-                    <ul>
-                        <li>Email: <a href="mailto:comercial@pristinesrl.com.ar">comercial@pristinesrl.com.ar</a></li>
-                        <li>Horario de atención: Lunes a Viernes de 8:00 a 18:00 hs</li>
-                    </ul>
-                </div>
-            </div>
-
-            <div class="footer-copy">
-                <span>&copy; 2026 Pristine S.R.L. Todos los derechos reservados.</span>
-                <span>Sistema de Gestión de Calidad • San Miguel, Buenos Aires</span>
-            </div>
+        <div class="service-body">
+          <h3>Centros de salud y diagnóstico</h3>
+          <p>Desinfección y sanitización controlada para centros médicos, diagnóstico por imágenes y laboratorios veterinarios o clínicos.</p>
+          <ul class="bullets">
+            <li>Manejo seguro y dosificación exacta de químicos</li>
+            <li>Procedimientos Operativos Estandarizados (POES)</li>
+            <li>Personal capacitado en bioseguridad</li>
+          </ul>
         </div>
-    </footer>
+      </article>
+      <article class="service">
+        <div class="photo">
+          <img src="img/servicio-corporativo-640.webp" srcset="img/servicio-corporativo-640.webp 640w, img/servicio-corporativo-1000.webp 1000w" sizes="(max-width:992px) 92vw, 380px" width="1000" height="667" alt="Supervisor de Pristine auditando oficinas corporativas" loading="lazy" decoding="async">
+          <span class="tag">Corporativo y consorcios</span>
+        </div>
+        <div class="service-body">
+          <h3>Oficinas y espacios comunes</h3>
+          <p>Limpieza integral y mantenimiento preventivo para edificios corporativos, sedes administrativas y conjuntos residenciales.</p>
+          <ul class="bullets">
+            <li>Auditorías periódicas con Hoja de Ruta digital</li>
+            <li>Cobertura ágil de ausentismos y reemplazos</li>
+            <li>Atención a detalles en áreas de alto tránsito</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
 
-    <!-- EFECTO SUAVE ANTI-TEMBLOR AL SCROLLEAR -->
-    <script>
-        (function handleHeaderScroll() {
-            const header = document.getElementById('main-header');
-            if (!header) return;
+<section class="section section--gray" id="diferenciales">
+  <div class="container pillars">
+    <div class="pillars-intro">
+      <h2>Su estándar es nuestro punto de partida</h2>
+      <p>No improvisamos: operamos bajo un Sistema de Gestión de Calidad propio con indicadores medibles y control real en campo.</p>
+    </div>
+    <ul class="pillars-list">
+      <li><h3>Supervisión de proximidad</h3><p>Presencia activa en cada cuenta para acompañar al personal operativo y anticipar desvíos antes de que se conviertan en reclamos para su empresa.</p></li>
+      <li><h3>Masters de Servicio auditados</h3><p>Cada establecimiento cuenta con un Master de Servicio detallado por sectores y frecuencias, auditado mensualmente mediante Hojas de Ruta.</p></li>
+      <li><h3>Estabilidad y formación continua</h3><p>Mantenemos una rotación anual inferior al 15% y capacitamos al 100% de nuestros operarios en uso seguro de productos químicos y elementos de protección.</p></li>
+      <li><h3>Rigor técnico y respaldo legal</h3><p>Cumplimiento estricto de normativa laboral, seguros al día, maquinaria adecuada para cada tipo de superficie e insumos profesionales certificados.</p></li>
+    </ul>
+  </div>
+</section>
 
-            let isScrolled = false;
-            let ticking = false;
+<section class="section" id="nosotros">
+  <div class="container">
+    <div class="head">
+      <h2>Misión, visión y valores</h2>
+      <p>Los principios que guían cada decisión operativa, desde la Dirección hasta cada operario en su puesto de trabajo.</p>
+    </div>
+    <div class="mv">
+      <article>
+        <h3>Nuestra misión</h3>
+        <p>Transformar la higiene operativa en un estándar de excelencia y precisión, garantizando entornos de trabajo seguros y productivos para nuestros clientes. Lideramos con proximidad y rigor técnico, revalorizando el oficio de nuestros colaboradores a través de la formación continua y procesos que aseguran resultados medibles en cada metro cuadrado.</p>
+      </article>
+      <article>
+        <h3>Nuestra visión</h3>
+        <p>Ser la empresa de servicios de higiene técnica referente en el mercado por su integridad y calidad superior, reconocida por la capacidad de convertir la limpieza en un activo estratégico para las empresas más exigentes, inspirando confianza absoluta en nuestros clientes y orgullo de pertenencia en nuestro equipo.</p>
+      </article>
+    </div>
+    <h3 class="values-title">Nuestros valores</h3>
+    <ul class="values">
+      <li><strong>Excelencia como mínimo</strong><span>No aceptamos el "así nomás". Cada tarea se ejecuta con máximo rigor y atención al detalle.</span></li>
+      <li><strong>Proximidad y escucha activa</strong><span>Estamos cerca del operario y del cliente para leer señales y resolver antes del problema.</span></li>
+      <li><strong>Rigor técnico</strong><span>Respetamos los procedimientos establecidos sin atajos, con productos y herramientas idóneas.</span></li>
+      <li><strong>Transparencia y confianza</strong><span>Actuamos con honestidad, reportando con veracidad y asumiendo responsabilidad.</span></li>
+      <li><strong>Empoderamiento</strong><span>Cada colaborador es dueño y responsable de la calidad de su propio metro cuadrado.</span></li>
+      <li><strong>Compromiso con la seguridad</strong><span>Protegemos la salud de nuestros operarios, clientes y terceros con cultura preventiva.</span></li>
+    </ul>
+  </div>
+</section>
 
-            const updateHeader = () => {
-                const y = window.scrollY || window.pageYOffset;
-                if (!isScrolled && y > 80) {
-                    header.classList.add('scrolled');
-                    isScrolled = true;
-                } else if (isScrolled && y < 30) {
-                    header.classList.remove('scrolled');
-                    isScrolled = false;
-                }
-                ticking = false;
-            };
+<section class="cta">
+  <div class="container">
+    <div>
+      <h2>¿Necesita cotizar o profesionalizar el servicio de limpieza de su empresa?</h2>
+      <p>Coordinamos una visita técnica sin cargo en CABA y Gran Buenos Aires.</p>
+    </div>
+    <a href="#presupuesto" class="btn-white">Solicitar presupuesto</a>
+  </div>
+</section>
+</main>
 
-            window.addEventListener('scroll', () => {
-                if (!ticking) {
-                    window.requestAnimationFrame(updateHeader);
-                    ticking = true;
-                }
-            }, { passive: true });
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><img src="img/logo-pristine.webp" width="297" height="240" alt="Pristine S.R.L." loading="lazy" decoding="async"></div>
+        <p>Tu bienestar comienza con la limpieza adecuada. Servicios profesionales de higiene técnica para industrias, salud y empresas.</p>
+      </div>
+      <div>
+        <h2>Cobertura y administración</h2>
+        <ul>
+          <li>Cobertura operativa: CABA y GBA</li>
+          <li><address>Base administrativa: Concejal Tribulato 548, San Miguel, Prov. de Buenos Aires</address></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Contacto comercial</h2>
+        <ul>
+          <li>Email: <a href="mailto:comercial@pristinesrl.com.ar">comercial@pristinesrl.com.ar</a></li>
+          <li>Horario de atención: lunes a viernes de 8:00 a 18:00 hs</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-copy">
+      <span>&copy; 2026 Pristine S.R.L. Todos los derechos reservados.</span>
+      <span>Sistema de Gestión de Calidad propio • San Miguel, Buenos Aires</span>
+    </div>
+  </div>
+</footer>
 
-            updateHeader();
-        })();
-    </script>
+<script>
+(function(){
+  /* Header: sombra y logo compacto al scrollear (con histéresis para evitar temblor) */
+  var h=document.getElementById('main-header'),on=false,tick=false;
+  function upd(){var y=window.scrollY||0;if(!on&&y>80){h.classList.add('scrolled');on=true}else if(on&&y<30){h.classList.remove('scrolled');on=false}tick=false}
+  window.addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});upd();
 
-    <!-- RESOLUTOR AUTOMÁTICO DE EXTENSIONES (.jpg / .png / .webp) PARA LAS 3 FOTOS -->
-    <script>
-        (function resolveServicePhotos() {
-            const exts = ['.jpg', '.png', '.webp', '.jpeg'];
-            const imgs = document.querySelectorAll('img[data-photo-base]');
+  /* Carrusel: clona el set de logos las veces necesarias para cubrir cualquier ancho de pantalla */
+  var t=document.querySelector('.track');
+  if(t&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var items=[].slice.call(t.children),w=t.getBoundingClientRect().width;
+    if(w){
+      var k=Math.max(1,Math.ceil(Math.max(innerWidth,screen.width)/w)),f=document.createDocumentFragment();
+      for(var i=0;i<2*k-1;i++)items.forEach(function(el){var c=el.cloneNode(true);c.setAttribute('aria-hidden','true');c.querySelector('img').alt='';f.appendChild(c)});
+      t.appendChild(f);t.style.setProperty('--dur',(k*w/50)+'s');
+    }
+  }
 
-            imgs.forEach(img => {
-                const base = img.getAttribute('data-photo-base');
-                let idx = 0;
+})();
+</script>
 
-                const tryNext = () => {
-                    if (idx >= exts.length) return;
-                    const candidate = base + exts[idx++];
-                    const tester = new Image();
-                    tester.onload = () => {
-                        img.src = candidate;
-                        if (base === 'img/hero-industrial') {
-                            const hero = document.querySelector('.hero');
-                            if (hero) {
-                                hero.style.backgroundImage = `linear-gradient(95deg, rgba(7, 29, 58, 0.91) 0%, rgba(7, 29, 58, 0.80) 55%, rgba(0, 70, 155, 0.72) 100%), url('${candidate}')`;
-                            }
-                        }
-                    };
-                    tester.onerror = tryNext;
-                    tester.src = candidate;
-                };
-
-                tryNext();
-            });
-        })();
-    </script>
-
-    <!-- VINCULACIÓN CON CLIENTY CRM (No mover: debe ir previo al cierre de body) -->
-    <script type="text/javascript" src="https://leads.godixital.com/js/leads_form_trigger.js"></script>
+<!-- VINCULACIÓN CON CLIENTY CRM (No mover: debe ir previo al cierre de body) -->
+<script type="text/javascript" src="https://leads.godixital.com/js/leads_form_trigger.js"></script>
 </body>
 </html>
